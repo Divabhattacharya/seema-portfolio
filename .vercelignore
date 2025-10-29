@@ -1,0 +1,17 @@
+# Exclude development and build artifacts from Vercel upload
+node_modules/
+.next/
+.netlify/
+.vercel/
+.git/
+
+# Common caches and tooling
+.cache/
+dist/
+coverage/
+.vscode/
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp

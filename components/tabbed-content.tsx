@@ -365,6 +365,17 @@ function SkillsContent() {
       ],
       color: "chart-4",
     },
+    {
+      category: "Academic Writing",
+      skills: [
+        "Academic Writing",
+        "Data Analysis",
+        "Statistical Software",
+        "Research Methodologies",
+        "Curriculum Development",
+      ],
+      color: "chart-5",
+    },
   ]
 
   return (
